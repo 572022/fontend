@@ -1,0 +1,9 @@
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+
+/* Nếu bạn dùng file riêng, cần thêm @reference để kết nối Tailwind chính */
+@reference "./index.css";
+
+.chitiet_img{
+    @apply bg-amber-800 w-[100px] h-[100px]
+}
